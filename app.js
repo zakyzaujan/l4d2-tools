@@ -10,12 +10,12 @@
     nav_notes: ["Catatan", "Notes"],
     eyebrow: ["LEFT 4 DEAD 2 · STANDALONE WINDOWS .EXE", "LEFT 4 DEAD 2 · STANDALONE WINDOWS .EXE"],
     hero_title: [
-      "UTILITAS DESKTOP <span>L4D2</span> RINGAN &amp; INSTAN",
-      "LIGHTWEIGHT <span>L4D2</span> DESKTOP UTILITIES",
+      "UTILITAS DESKTOP <span>L4D2</span>",
+      "<span>L4D2</span> DESKTOP UTILITIES",
     ],
     hero_lead: [
-      "Buat custom spray (gambar, GIF, 2-gambar) dan custom HUD crosshair untuk Left 4 Dead 2 langsung di PC kamu — tanpa install Python, tanpa upload ke server.",
-      "Create custom sprays (images, GIFs, 2-image mipmap sprays) and custom HUD crosshairs for Left 4 Dead 2 locally on your PC — no Python setup, 100% offline.",
+      "Buat custom spray dan custom HUD crosshair untuk Left 4 Dead 2 langsung di PC, tanpa install Python, tanpa upload ke server.",
+      "Create custom sprays and custom HUD crosshairs for Left 4 Dead 2 right on your PC, no Python setup, no server uploads.",
     ],
     sec_tools: ["UNDUH APLIKASI", "DOWNLOAD APPS"],
     sec_tools_sub: [
