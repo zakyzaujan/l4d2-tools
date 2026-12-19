@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coldweaver's L4D2 Tools — Spray &amp; Crosshair Maker</title>
+  <meta name="description" content="Aplikasi desktop offline & ringan untuk membuat Spray dan Custom HUD Crosshair Left 4 Dead 2." />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-icons" aria-hidden="true">
+          <img src="assets/spray-icon.png" alt="" />
+          <img src="assets/crosshair-icon.png" alt="" />
+        </span>
+        <span>
+          <span class="brand-title">COLDWEAVER'S L4D2 TOOLS</span>
+          <span class="brand-sub" data-i18n="brand_sub">Windows Desktop Utilities · Offline</span>
+        </span>
+      </a>
+
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#tools" data-i18n="nav_tools">Aplikasi</a>
+          <a href="#guide" data-i18n="nav_guide">Cara Pakai</a>
+          <a href="#notes" data-i18n="nav_notes">Catatan</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="en" type="button">EN</button>
+          <button class="lang-btn active" data-lang="id" type="button">ID</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow" data-i18n="eyebrow">LEFT 4 DEAD 2 · STANDALONE WINDOWS .EXE</div>
+        <h1 data-i18n-html="hero_title">UTILITAS DESKTOP <span>L4D2</span> RINGAN &amp; INSTAN</h1>
+        <p class="hero-lead" data-i18n="hero_lead">
+          Buat custom spray (gambar, GIF, 2-gambar) dan custom HUD crosshair untuk Left 4 Dead 2 langsung di PC kamu — tanpa install Python, tanpa upload ke server.
+        </p>
+      </div>
+    </section>
+
+    <section id="tools" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="sec_tools">UNDUH APLIKASI</h2>
+          <p data-i18n="sec_tools_sub">Windows 10 / 11 (64-bit) · File .exe mandiri, langsung klik jalan</p>
+        </div>
+
+        <div class="tools-grid">
+          <!-- SPRAY MAKER -->
+          <article class="tool-card">
+            <div class="tool-top">
+              <img class="tool-icon" src="assets/spray-icon.png" alt="L4D2 Spray Maker icon" />
+              <div class="tool-title-wrap">
+                <h3>L4D2 SPRAY MAKER</h3>
+                <div class="tool-badges">
+                  <span class="badge accent" id="spray-ver">v1.5.0</span>
+                  <span class="badge" id="spray-size">24.6 MB</span>
+                  <span class="badge">Windows .exe</span>
+                </div>
+              </div>
+            </div>
+            <p class="tool-desc" data-i18n="spray_desc">
+              Ubah gambar, GIF, APNG, atau WebP menjadi file spray .vtf/.vmt Left 4 Dead 2 lengkap dengan pengelola spray bawaan.
+            </p>
+            <ul class="feat-list" id="spray-feats"></ul>
+            <div class="tool-actions">
+              <a class="btn btn-primary" id="spray-dl" href="#" target="_blank" rel="noopener" data-i18n="btn_download_spray">Download Spray Maker (.exe)</a>
+              <a class="btn btn-quiet" href="#guide" data-guide-jump="spray" data-i18n="btn_guide">Panduan</a>
+            </div>
+            <div class="sha-row">
+              <span class="sha-val" id="spray-sha">SHA256: ...</span>
+              <button class="mini-copy" type="button" data-copy-sha="spray" data-i18n="btn_copy">Salin</button>
+            </div>
+          </article>
+
+          <!-- CROSSHAIR MAKER -->
+          <article class="tool-card">
+            <div class="tool-top">
+              <img class="tool-icon" src="assets/crosshair-icon.png" alt="L4D2 Crosshair Maker icon" />
+              <div class="tool-title-wrap">
+                <h3>L4D2 CROSSHAIR MAKER</h3>
+                <div class="tool-badges">
+                  <span class="badge accent" id="crosshair-ver">v1.5.0</span>
+                  <span class="badge" id="crosshair-size">26.2 MB</span>
+                  <span class="badge">Windows .exe</span>
+                </div>
+              </div>
+            </div>
+            <p class="tool-desc" data-i18n="xhair_desc">
+              Desain preset crosshair vektor atau ubah gambar jadi custom HUD crosshair .vpk lossless (256×256) dalam satu klik.
+            </p>
+            <ul class="feat-list" id="xhair-feats"></ul>
+            <div class="tool-actions">
+              <a class="btn btn-primary" id="crosshair-dl" href="#" target="_blank" rel="noopener" data-i18n="btn_download_xhair">Download Crosshair Maker (.exe)</a>
+              <a class="btn btn-quiet" href="#guide" data-guide-jump="crosshair" data-i18n="btn_guide">Panduan</a>
+            </div>
+            <div class="sha-row">
+              <span class="sha-val" id="crosshair-sha">SHA256: ...</span>
+              <button class="mini-copy" type="button" data-copy-sha="crosshair" data-i18n="btn_copy">Salin</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 data-i18n="sec_guide">CARA PAKAI</h2>
+          <p data-i18n="sec_guide_sub">Langkah singkat memasang hasil ke Left 4 Dead 2</p>
+        </div>
+
+        <div class="guide-tabs" role="tablist">
+          <button class="tab-btn active" type="button" data-guide-tab="crosshair">L4D2 Crosshair Maker</button>
+          <button class="tab-btn" type="button" data-guide-tab="spray">L4D2 Spray Maker</button>
+        </div>
+
+        <div class="steps-stack" id="guide-steps"></div>
+      </div>
+    </section>
+
+    <section id="notes" class="section">
+      <div class="wrap">
+        <div class="notice">
+          <h3 data-i18n="note_title">CATATAN WINDOWS SMARTSCREEN</h3>
+          <p data-i18n-html="note_body">
+            Karena file <code>.exe</code> ini adalah aplikasi pribadi tanpa sertifikat berbayar, Windows SmartScreen mungkin menampilkan peringatan <strong>"Windows protected your PC"</strong> saat pertama kali dibuka. Klik <strong>More info</strong> lalu <strong>Run anyway</strong> — kamu juga bisa mencocokkan hash <strong>SHA256</strong> di atas untuk memastikan file asli.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span data-i18n="footer_left">Coldweaver's L4D2 Tools · Dibuat untuk penggunaan komunitas &amp; pribadi Left 4 Dead 2.</span>
+      <a id="github-releases-link" href="#" target="_blank" rel="noopener" data-i18n="footer_releases">Semua Rilis di GitHub →</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="site-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
