@@ -4,7 +4,7 @@
   let activeGuide = "crosshair";
 
   const I18N = {
-    brand_sub: ["Utilitas Desktop Windows · Offline", "Windows Desktop Utilities · Offline"],
+    brand_sub: ["Utilitas Desktop Windows", "Windows Desktop Utilities"],
     nav_tools: ["Aplikasi", "Apps"],
     nav_guide: ["Cara Pakai", "How to Use"],
     nav_notes: ["Catatan", "Notes"],
@@ -14,13 +14,13 @@
       "<span>L4D2</span> DESKTOP UTILITIES",
     ],
     hero_lead: [
-      "Buat custom spray dan custom HUD crosshair untuk Left 4 Dead 2 langsung di PC, tanpa install Python, tanpa upload ke server.",
-      "Create custom sprays and custom HUD crosshairs for Left 4 Dead 2 right on your PC, no Python setup, no server uploads.",
+      "Buat custom spray dan custom HUD crosshair untuk Left 4 Dead 2 langsung di PC, tanpa upload ke server.",
+      "Create custom sprays and custom HUD crosshairs for Left 4 Dead 2 right on your PC, without uploading to any server.",
     ],
     sec_tools: ["UNDUH APLIKASI", "DOWNLOAD APPS"],
     sec_tools_sub: [
-      "Windows 10 / 11 (64-bit) · File .exe mandiri, langsung klik jalan",
-      "Windows 10 / 11 (64-bit) · Standalone .exe, double-click to run",
+      "Windows 10 / 11 (64-bit) · File .exe",
+      "Windows 10 / 11 (64-bit) · .exe",
     ],
     spray_desc: [
       "Ubah gambar, GIF, APNG, atau WebP menjadi file spray .vtf/.vmt Left 4 Dead 2 lengkap dengan pengelola spray bawaan.",
@@ -41,12 +41,12 @@
     ],
     note_title: ["CATATAN WINDOWS SMARTSCREEN", "WINDOWS SMARTSCREEN NOTE"],
     note_body: [
-      'Karena file <code>.exe</code> ini adalah aplikasi pribadi tanpa sertifikat berbayar, Windows SmartScreen mungkin menampilkan peringatan <strong>"Windows protected your PC"</strong> saat pertama kali dibuka. Klik <strong>More info</strong> lalu <strong>Run anyway</strong> — kamu juga bisa mencocokkan hash <strong>SHA256</strong> di atas untuk memastikan file asli.',
-      'Because these <code>.exe</code> files are personal unsigned builds, Windows SmartScreen may show <strong>"Windows protected your PC"</strong> on first launch. Click <strong>More info</strong> then <strong>Run anyway</strong> — you can also verify the <strong>SHA256</strong> hash above.',
+      'Karena file <code>.exe</code> ini adalah aplikasi pribadi tanpa sertifikat berbayar, Windows SmartScreen mungkin menampilkan peringatan <strong>"Windows protected your PC"</strong> saat pertama kali dibuka. Klik <strong>More info</strong> lalu <strong>Run anyway</strong>, kamu juga bisa mencocokkan hash <strong>SHA256</strong> di atas untuk memastikan file asli.',
+      'Because these <code>.exe</code> files are personal unsigned builds, Windows SmartScreen may show <strong>"Windows protected your PC"</strong> on first launch. Click <strong>More info</strong> then <strong>Run anyway</strong>, you can also verify the <strong>SHA256</strong> hash above.',
     ],
     footer_left: [
-      "Coldweaver's L4D2 Tools · Utilitas lokal untuk Left 4 Dead 2.",
-      "Coldweaver's L4D2 Tools · Local desktop utilities for Left 4 Dead 2.",
+      "Coldweaver's L4D2 Tools · Utilitas untuk Left 4 Dead 2.",
+      "Coldweaver's L4D2 Tools · Desktop utilities for Left 4 Dead 2.",
     ],
     footer_releases: ["Semua Rilis di GitHub →", "All Releases on GitHub →"],
     copied_toast: ["Disalin ke clipboard!", "Copied to clipboard!"],

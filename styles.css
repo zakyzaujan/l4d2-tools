@@ -451,7 +451,7 @@ a:hover { text-decoration: underline; }
 .step-shot {
   display: block;
   width: 100%;
-  max-width: 780px;
+  max-width: 520px;
   margin-top: 14px;
   border: 1px solid var(--line-strong);
   background: var(--field);
