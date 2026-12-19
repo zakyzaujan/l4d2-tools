@@ -89,70 +89,130 @@
     crosshair: {
       id: [
         {
-          t: "1. Syarat HUD Custom Crosshair",
-          b: "Custom crosshair di L4D2 berjalan lewat overlay HUD (<code>gfx\\vgui\\defaultweapon</code>). Pastikan kamu memakai <strong>HUD yang mendukung custom crosshair</strong> seperti <strong>SchismHUD</strong>, <strong>UrikHUD</strong>, atau <strong>avHUD</strong>.",
+          t: "1. SYARAT HUD CUSTOM CROSSHAIR",
+          b: "Custom crosshair di L4D2 ditampilkan lewat overlay HUD (<code>gfx\\vgui\\defaultweapon</code>). Pastikan kamu memakai <strong>HUD yang mendukung custom crosshair</strong> seperti <strong>SchismHUD</strong>, <strong>UrikHUD</strong>, atau <strong>avHUD</strong>. Jika hanya memakai HUD bawaan, custom crosshair <strong>tidak akan muncul</strong>.",
         },
         {
-          t: "2. Desain atau Impor Gambar Crosshair",
-          b: "Pilih <strong>Preset Vektor</strong> atau <strong>Dari Gambar</strong>. Untuk gambar multi-warna, mode <strong>Ganti per Warna</strong> otomatis mendeteksi warna dominan sehingga tiap warna bisa diubah atau dijadikan transparan.",
+          t: "2. DESAIN ATAU IMPOR GAMBAR",
+          b: "Di tab <strong>Buat Crosshair</strong>, pilih <strong>Preset Vektor</strong> (4-Petal, Dual-Arc, Tri-Angled, Cross, dll.) atau <strong>Dari Gambar</strong> (PNG, JPG, WebP, BMP). Atur <strong>ukuran</strong>, <strong>warna</strong>, <strong>opacity</strong>, <strong>outline</strong>, dan <strong>dot tengah</strong> sambil melihat <strong>simulasi skala asli 1080p</strong> secara instan.",
         },
         {
-          t: "3. Klik Buat & Pasang VPK lalu Restart L4D2",
-          b: "Isi nama addon, pastikan folder L4D2 benar, lalu klik <strong>BUAT &amp; PASANG VPK</strong>. Aktifkan <strong>hanya 1 addon crosshair</strong> di menu Add-ons L4D2, lalu <strong>restart game</strong>.",
+          t: "3. BUAT & PASANG KE ADDONS",
+          b: "Isi <strong>Nama Addon / VPK</strong>, pastikan <strong>Folder L4D2</strong> mengarah ke instalasi Left 4 Dead 2 (tempat <code>bin\\vpk.exe</code> berada), lalu klik <strong>BUAT &amp; PASANG VPK</strong>. Aplikasi otomatis merender <strong>VTF 256×256 lossless</strong> dan langsung menyalinnya ke <code>left4dead2\\addons\\</code>.",
         },
         {
-          t: "4. Sembunyikan / Aktifkan Kembali Crosshair Bawaan",
-          b: "Buka <strong>developer console (<code>~</code>)</strong> atau masukkan ke <code>left4dead2\\cfg\\autoexec.cfg</code>:",
+          t: "4. AKTIFKAN 1 ADDON & RESTART GAME",
+          b: "Buka menu <strong>Add-ons</strong> di L4D2 dan pastikan <strong>hanya 1 addon crosshair</strong> yang dicentang (matikan crosshair Workshop/lokal lain agar tidak bentrok). L4D2 hanya membaca addon saat startup, jadi <strong>wajib restart game</strong> setiap kali kamu memasang atau mengganti <code>.vpk</code>.",
+        },
+        {
+          t: "5. MATIKAN ATAU AKTIFKAN KEMBALI CROSSHAIR BAWAAN",
+          b: "Buka <strong>developer console (<code>~</code>)</strong> di game (atau simpan di <code>left4dead2\\cfg\\autoexec.cfg</code>) untuk menyembunyikan crosshair garis bawaan agar tidak dobel, atau untuk <strong>mengaktifkannya kembali</strong> kapan saja. <span class=\"step-note\">(Jika sebelumnya memakai <code>crosshair 0</code>, kembalikan dengan <code>crosshair 1</code>.)</span>",
           cmds: true,
+        },
+        {
+          t: '6. TIPS MODE "DARI GAMBAR"',
+          b: "• Gambar <strong>multi-warna</strong> otomatis mempertahankan warna aslinya tanpa tertimpa.<br>• Mode <strong>Ganti per Warna</strong> mendeteksi warna dominan sehingga tiap warna bisa diganti atau dibuat transparan.<br>• Ubah <strong>Hapus Background</strong> ke <code>white</code> jika ingin melubangi area putih di dalam gambar.<br>• Centang <strong>Dot Tengah</strong> kapan saja — titik tengah selalu tampil di <strong>layer paling atas</strong> di atas gambar.",
         },
       ],
       en: [
         {
-          t: "1. Custom Crosshair HUD Required",
-          b: "Custom crosshairs in L4D2 render via a HUD overlay (<code>gfx\\vgui\\defaultweapon</code>). Make sure you use a <strong>custom-crosshair HUD</strong> such as <strong>SchismHUD</strong>, <strong>UrikHUD</strong>, or <strong>avHUD</strong>.",
+          t: "1. CUSTOM CROSSHAIR HUD REQUIRED",
+          b: "Custom crosshairs in L4D2 are rendered via a HUD overlay (<code>gfx\\vgui\\defaultweapon</code>). Make sure you use a <strong>HUD with custom crosshair support</strong> such as <strong>SchismHUD</strong>, <strong>UrikHUD</strong>, or <strong>avHUD</strong>. With the stock HUD alone, custom crosshairs <strong>will not appear</strong>.",
         },
         {
-          t: "2. Design or Import Your Crosshair",
-          b: "Pick a <strong>Vector Preset</strong> or <strong>From Image</strong>. For multi-color graphics, <strong>Per-Color Edit</strong> detects dominant colors automatically so you can recolor or hide any color individually.",
+          t: "2. DESIGN OR IMPORT AN IMAGE",
+          b: "In the <strong>Make Crosshair</strong> tab, choose <strong>Vector Preset</strong> (4-Petal, Dual-Arc, Tri-Angled, Cross, etc.) or <strong>From Image</strong> (PNG, JPG, WebP, BMP). Adjust <strong>size</strong>, <strong>color</strong>, <strong>opacity</strong>, <strong>outline</strong>, and <strong>center dot</strong> with instant <strong>native 1080p preview</strong>.",
         },
         {
-          t: "3. Build & Install VPK, then Restart L4D2",
-          b: "Enter an addon name, verify your L4D2 folder, and click <strong>BUILD &amp; INSTALL VPK</strong>. Keep <strong>only 1 crosshair addon</strong> checked in L4D2's Add-ons menu, then <strong>restart the game</strong>.",
+          t: "3. BUILD & INSTALL TO ADDONS",
+          b: "Enter an <strong>Addon / VPK Name</strong>, verify the <strong>L4D2 Folder</strong> points to your Left 4 Dead 2 install (containing <code>bin\\vpk.exe</code>), then click <strong>BUILD &amp; INSTALL VPK</strong>. The app renders a <strong>lossless 256×256 VTF</strong> and copies it straight to <code>left4dead2\\addons\\</code>.",
         },
         {
-          t: "4. Hide or Restore the Vanilla Crosshair",
-          b: "Open the <strong>developer console (<code>~</code>)</strong> or add to <code>left4dead2\\cfg\\autoexec.cfg</code>:",
+          t: "4. ENABLE 1 ADDON & RESTART GAME",
+          b: "Open the <strong>Add-ons</strong> menu in L4D2 and keep <strong>only 1 crosshair addon</strong> enabled (disable other Workshop/local crosshairs to avoid conflicts). L4D2 loads addons only at startup, so <strong>always restart the game</strong> after installing or updating a <code>.vpk</code>.",
+        },
+        {
+          t: "5. HIDE OR RESTORE THE VANILLA CROSSHAIR",
+          b: "Open the <strong>developer console (<code>~</code>)</strong> in-game (or add to <code>left4dead2\\cfg\\autoexec.cfg</code>) to hide L4D2's default 4-line crosshair so it doesn't overlap, or to <strong>re-enable it</strong> anytime. <span class=\"step-note\">(If you used <code>crosshair 0</code>, restore it with <code>crosshair 1</code>.)</span>",
           cmds: true,
+        },
+        {
+          t: '6. "FROM IMAGE" MODE TIPS',
+          b: "• <strong>Multi-color</strong> images automatically keep their original colors without being tinted.<br>• <strong>Per-Color Edit</strong> detects dominant colors so you can recolor or hide any color individually.<br>• Set <strong>Remove Background</strong> to <code>white</code> if you want to punch out white areas inside the image.<br>• Enable <strong>Center Dot</strong> anytime — it always renders on the <strong>top layer</strong> above the image.",
         },
       ],
     },
     spray: {
       id: [
         {
-          t: "1. Pilih Gambar atau GIF",
-          b: "Buka <strong>L4D2 Spray Maker</strong>, lalu pilih gambar (PNG/JPG/WebP) atau animasi (GIF/APNG). Kamu juga bisa memilih mode <strong>2 Gambar</strong> agar spray berubah saat dilihat dari jauh/miring.",
+          t: "1. BUKA OPTIONS",
+          b: "Di menu utama Left 4 Dead 2, klik <strong>Options</strong>.",
+          img: "assets/guide/step1.webp",
         },
         {
-          t: "2. Buat & Pasang ke Folder L4D2",
-          b: "Atur nama spray, bentuk, dan kualitas, klik <strong>Buat Spray</strong>, lalu klik <strong>Pasang ke L4D2</strong> (otomatis disalin ke folder spray Left 4 Dead 2).",
+          t: "2. PILIH MULTIPLAYER",
+          b: "Di submenu Options, pilih <strong>Multiplayer</strong>.",
+          img: "assets/guide/step2.webp",
         },
         {
-          t: "3. Pilih Spray di Dalam Game",
-          b: "Buka <strong>Options → Multiplayer → Spraypaint Image → Custom Logo</strong>, pilih file <code>.vtf</code> spray kamu, lalu tekan <strong>T</strong> di dalam game untuk menyemprotkan spray.",
+          t: "3. PILIH CUSTOM LOGO",
+          b: "Pada <strong>Spraypaint Image</strong>, klik dropdown lalu pilih <strong>Custom Logo</strong>.",
+          img: "assets/guide/step3.webp",
+        },
+        {
+          t: "4. PILIH FILE SPRAY (.VTF)",
+          b: "Di jendela <strong>Custom Logo</strong>, pilih file <strong>.vtf</strong> spray kamu lalu klik <strong>Open</strong>.",
+          img: "assets/guide/step4.webp",
+        },
+        {
+          t: "5. CEK PREVIEW & KLIK DONE",
+          b: "Pastikan preview spray sudah muncul, lalu klik <strong>Done</strong> di bagian bawah.",
+          img: "assets/guide/step5.webp",
+        },
+        {
+          t: "6. PAKAI SAAT BERMAIN",
+          b: "Arahkan ke tembok atau lantai lalu tekan tombol <strong>T</strong> (default).",
+          img: "assets/guide/step6.webp",
+        },
+        {
+          t: "CATATAN SINGKAT",
+          b: "• Kalau spray baru belum muncul di daftar, <strong>tutup lalu buka ulang game</strong>.<br>• Untuk <strong>spray 2 gambar</strong>, lihat dari <strong>dekat/lurus</strong> untuk gambar 1, lalu <strong>mundur atau sudut miring</strong> untuk melihat gambar 2.",
         },
       ],
       en: [
         {
-          t: "1. Choose an Image or GIF",
-          b: "Launch <strong>L4D2 Spray Maker</strong> and choose an image (PNG/JPG/WebP) or animation (GIF/APNG), or switch to <strong>2 Images</strong> mode for distance/angle mipmap sprays.",
+          t: "1. OPEN OPTIONS",
+          b: "From the Left 4 Dead 2 main menu, click <strong>Options</strong>.",
+          img: "assets/guide/step1.webp",
         },
         {
-          t: "2. Convert & Install to L4D2",
-          b: "Pick your spray name, framing, and quality, click <strong>Make Spray</strong>, then click <strong>Install to L4D2</strong> to copy it directly into your Left 4 Dead 2 folder.",
+          t: "2. SELECT MULTIPLAYER",
+          b: "In the Options submenu, pick <strong>Multiplayer</strong>.",
+          img: "assets/guide/step2.webp",
         },
         {
-          t: "3. Select the Spray In-Game",
-          b: "Go to <strong>Options → Multiplayer → Spraypaint Image → Custom Logo</strong>, select your <code>.vtf</code> file, and press <strong>T</strong> in-game to spray.",
+          t: "3. CHOOSE CUSTOM LOGO",
+          b: "Under <strong>Spraypaint Image</strong>, open the dropdown and select <strong>Custom Logo</strong>.",
+          img: "assets/guide/step3.webp",
+        },
+        {
+          t: "4. PICK YOUR SPRAY (.VTF)",
+          b: "In the <strong>Custom Logo</strong> window, select your <strong>.vtf</strong> spray file and click <strong>Open</strong>.",
+          img: "assets/guide/step4.webp",
+        },
+        {
+          t: "5. CHECK PREVIEW & CLICK DONE",
+          b: "Make sure the spray preview appears, then click <strong>Done</strong> at the bottom.",
+          img: "assets/guide/step5.webp",
+        },
+        {
+          t: "6. USE IT IN GAME",
+          b: "Aim at a wall or floor and press <strong>T</strong> (default key).",
+          img: "assets/guide/step6.webp",
+        },
+        {
+          t: "QUICK NOTES",
+          b: "• If a new spray doesn't appear in the list, <strong>restart the game</strong>.<br>• For <strong>2-image sprays</strong>, view <strong>close/straight</strong> for image 1, then <strong>step back or look from an angle</strong> to see image 2.",
         },
       ],
     },
@@ -215,7 +275,10 @@
                </div>
              </div>`
           : "";
-        return `<article class="step-card"><h3>${s.t}</h3><p>${s.b}</p>${cmdHtml}</article>`;
+        const imgHtml = s.img
+          ? `<img class="step-shot" src="${s.img}" alt="${s.t}" loading="lazy" />`
+          : "";
+        return `<article class="step-card"><h3>${s.t}</h3><p>${s.b}</p>${cmdHtml}${imgHtml}</article>`;
       })
       .join("");
   }

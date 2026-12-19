@@ -448,6 +448,19 @@ a:hover { text-decoration: underline; }
   border: 1px solid var(--line);
   padding: 1px 6px;
 }
+.step-shot {
+  display: block;
+  width: 100%;
+  max-width: 780px;
+  margin-top: 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--field);
+}
+.step-note {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
 
 .cmd-grid {
   display: grid;
