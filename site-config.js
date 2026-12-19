@@ -2,7 +2,7 @@
 // After creating your GitHub repository & uploading the .exe files to GitHub Releases,
 // replace GITHUB_USER and GITHUB_REPO below — all download links update automatically!
 window.SITE_CONFIG = {
-  githubUser: "coldweaver0",
+  githubUser: "zakyzaujan",
   githubRepo: "l4d2-tools",
   tools: {
     spray: {
@@ -15,12 +15,12 @@ window.SITE_CONFIG = {
       updated: "2026-12-07",
     },
     crosshair: {
-      version: "1.5.0",
-      tag: "crosshair-v1.5.0",
+      version: "1.5.1",
+      tag: "crosshair-v1.5.1",
       filename: "Coldweaver-L4D2-Crosshair-Maker.exe",
       sizeMb: "26.2 MB",
-      bytes: 27489397,
-      sha256: "2f531b24172616c5b7363747269e9b2fe66ad9d316383f4c850d373f5cef6fb8",
+      bytes: 27508585,
+      sha256: "a2629076bd259a833da3b0c73a0e5ce453bf41e3f212816f43a4768e7d2de5a3",
       updated: "2026-12-19",
     },
   },
