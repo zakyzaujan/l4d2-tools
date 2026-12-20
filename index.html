@@ -130,12 +130,17 @@
 
     <section id="notes" class="section">
       <div class="wrap">
-        <div class="notice">
-          <h3 data-i18n="note_title">CATATAN WINDOWS SMARTSCREEN</h3>
+        <div class="section-head">
+          <h2 data-i18n="sec_notes">CATATAN</h2>
+          <p data-i18n="sec_notes_sub">Informasi saat pertama kali menjalankan file .exe</p>
+        </div>
+
+        <article class="step-card">
+          <h3 data-i18n="note_title">WINDOWS SMARTSCREEN</h3>
           <p data-i18n-html="note_body">
             Karena file <code>.exe</code> ini adalah aplikasi pribadi tanpa sertifikat berbayar, Windows SmartScreen mungkin menampilkan peringatan <strong>"Windows protected your PC"</strong> saat pertama kali dibuka. Klik <strong>More info</strong> lalu <strong>Run anyway</strong>, kamu juga bisa mencocokkan hash <strong>SHA256</strong> di atas untuk memastikan file asli.
           </p>
-        </div>
+        </article>
       </div>
     </section>
   </main>
@@ -149,7 +154,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="site-config.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <script src="site-config.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

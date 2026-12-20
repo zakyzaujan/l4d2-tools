@@ -39,7 +39,12 @@
       "Langkah singkat memasang hasil ke Left 4 Dead 2",
       "Quick steps to install your creations in Left 4 Dead 2",
     ],
-    note_title: ["CATATAN WINDOWS SMARTSCREEN", "WINDOWS SMARTSCREEN NOTE"],
+    sec_notes: ["CATATAN", "NOTES"],
+    sec_notes_sub: [
+      "Informasi saat pertama kali menjalankan file .exe",
+      "Info for running the .exe for the first time",
+    ],
+    note_title: ["WINDOWS SMARTSCREEN", "WINDOWS SMARTSCREEN"],
     note_body: [
       'Karena file <code>.exe</code> ini adalah aplikasi pribadi tanpa sertifikat berbayar, Windows SmartScreen mungkin menampilkan peringatan <strong>"Windows protected your PC"</strong> saat pertama kali dibuka. Klik <strong>More info</strong> lalu <strong>Run anyway</strong>, kamu juga bisa mencocokkan hash <strong>SHA256</strong> di atas untuk memastikan file asli.',
       'Because these <code>.exe</code> files are personal unsigned builds, Windows SmartScreen may show <strong>"Windows protected your PC"</strong> on first launch. Click <strong>More info</strong> then <strong>Run anyway</strong>, you can also verify the <strong>SHA256</strong> hash above.',
