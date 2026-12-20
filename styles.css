@@ -94,11 +94,16 @@ a:hover { text-decoration: underline; }
   gap: 12px;
   color: var(--text);
   text-decoration: none;
+  min-width: 0;
 }
 .brand:hover { text-decoration: none; }
+.brand-text {
+  min-width: 0;
+}
 .brand-icons {
   display: flex;
   align-items: center;
+  flex-shrink: 0;
 }
 .brand-icons img {
   width: 34px;
@@ -146,6 +151,7 @@ a:hover { text-decoration: underline; }
   display: inline-flex;
   border: 1px solid var(--line);
   background: var(--field);
+  flex-shrink: 0;
 }
 .lang-btn {
   border: 0;
@@ -236,6 +242,7 @@ a:hover { text-decoration: underline; }
   padding: 24px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
   transition: border-color 0.16s, transform 0.16s;
 }
 .tool-card:hover {
@@ -369,6 +376,7 @@ a:hover { text-decoration: underline; }
   color: var(--muted);
 }
 .sha-val {
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -447,6 +455,8 @@ a:hover { text-decoration: underline; }
   background: var(--field);
   border: 1px solid var(--line);
   padding: 1px 6px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 .step-shot {
   display: block;
@@ -553,4 +563,182 @@ a:hover { text-decoration: underline; }
   .tools-grid { grid-template-columns: 1fr; }
   .nav-links { display: none; }
   .section-head { flex-direction: column; gap: 4px; }
+}
+
+@media (max-width: 600px) {
+  .wrap {
+    padding: 0 16px;
+  }
+
+  .header-inner {
+    height: auto;
+    min-height: 60px;
+    padding: 10px 0;
+    gap: 10px;
+  }
+  .brand {
+    gap: 9px;
+  }
+  .brand-icons img {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+  }
+  .brand-icons img + img {
+    margin-left: -8px;
+  }
+  .brand-title {
+    font-size: 17px;
+    line-height: 1.08;
+    letter-spacing: 0.02em;
+  }
+  .brand-sub {
+    font-size: 10.5px;
+    margin-top: 2px;
+  }
+  .header-right {
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .lang-btn {
+    padding: 4px 9px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 34px 0 22px;
+  }
+  .eyebrow {
+    font-size: 11px;
+    padding: 3px 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .hero h1 {
+    font-size: clamp(32px, 9.5vw, 42px);
+    margin-bottom: 10px;
+  }
+  .hero-lead {
+    font-size: 15.5px;
+    line-height: 1.5;
+  }
+
+  .section {
+    padding: 18px 0 28px;
+  }
+  .section-head h2 {
+    font-size: 24px;
+  }
+  .section-head p {
+    font-size: 13.5px;
+  }
+
+  .tool-card {
+    padding: 18px 16px;
+  }
+  .tool-top {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .tool-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+  }
+  .tool-title-wrap h3 {
+    font-size: 22px;
+  }
+  .tool-desc {
+    font-size: 14.5px;
+  }
+  .feat-list li {
+    font-size: 14px;
+  }
+  .tool-actions {
+    flex-direction: column;
+  }
+  .tool-actions .btn {
+    width: 100%;
+    flex: none;
+    font-size: 15.5px;
+    padding: 11px 16px;
+  }
+
+  .guide-tabs {
+    display: flex;
+    width: 100%;
+    gap: 6px;
+  }
+  .tab-btn {
+    flex: 1;
+    font-size: 14px;
+    padding: 9px 8px;
+    text-align: center;
+    letter-spacing: 0.02em;
+  }
+
+  .step-card {
+    padding: 15px 16px;
+  }
+  .step-card h3 {
+    font-size: 18px;
+  }
+  .step-card p {
+    font-size: 14.5px;
+  }
+  .step-card code {
+    font-size: 12px;
+  }
+  .cmd-row {
+    align-items: center;
+    gap: 10px;
+    padding: 10px 11px;
+  }
+  .cmd-left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+  }
+  .cmd-lbl {
+    font-size: 13px;
+  }
+
+  .notice {
+    padding: 14px 16px;
+    margin-top: 10px;
+  }
+  .notice p {
+    font-size: 14px;
+  }
+
+  .site-footer {
+    margin-top: 20px;
+    padding: 18px 0 28px;
+  }
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-title {
+    font-size: 15.5px;
+  }
+  .brand-sub {
+    display: none;
+  }
+  .tab-btn {
+    font-size: 13px;
+    padding: 8px 6px;
+  }
 }
