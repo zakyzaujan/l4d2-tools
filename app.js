@@ -14,8 +14,8 @@
       "<span>L4D2</span> DESKTOP UTILITIES",
     ],
     hero_lead: [
-      "Buat custom spray dan custom HUD crosshair untuk Left 4 Dead 2 langsung di PC, tanpa upload ke server.",
-      "Create custom sprays and custom HUD crosshairs for Left 4 Dead 2 right on your PC, without uploading to any server.",
+      "Buat custom spray, custom HUD crosshair, hingga kelola port mod lengkap (cover, portrait VTF, VMT, VPK, & WAV) untuk Left 4 Dead 2 langsung di PC.",
+      "Create custom sprays, custom HUD crosshairs, and manage full Left 4 Dead 2 mod ports (covers, VTF portraits, VMTs, VPKs, & WAVs) right on your PC.",
     ],
     sec_tools: ["UNDUH APLIKASI", "DOWNLOAD APPS"],
     sec_tools_sub: [
@@ -30,8 +30,13 @@
       "Desain preset crosshair vektor atau ubah gambar jadi custom HUD crosshair .vpk lossless (256×256) dalam satu klik.",
       "Design vector crosshair presets or convert any image into a lossless 256×256 custom HUD crosshair .vpk in one click.",
     ],
+    modstudio_desc: [
+      "Studio modding L4D2 all-in-one: Cover & HUD/UI Showcase, Model Inspector, Texture & VMT, VPK & MDL Audit, dan Audio WAV Matcher.",
+      "All-in-one L4D2 modding studio: Cover & HUD/UI Showcase, Model Inspector, Texture & VMT, VPK & MDL Audit, and Audio WAV Matcher.",
+    ],
     btn_download_spray: ["Download Spray Maker (.exe)", "Download Spray Maker (.exe)"],
     btn_download_xhair: ["Download Crosshair Maker (.exe)", "Download Crosshair Maker (.exe)"],
+    btn_download_modstudio: ["Download Mod Studio (.exe)", "Download Mod Studio (.exe)"],
     btn_guide: ["Panduan", "Guide"],
     btn_copy: ["Salin", "Copy"],
     sec_guide: ["CARA PAKAI", "HOW TO USE"],
@@ -86,6 +91,22 @@
         "Import images with auto palette detection & Per-Color Edit (including transparency)",
         "Instant live preview on 3 backgrounds + native 1080p 1:1 simulation",
         "Lossless 256×256 VTF export & 1-click .vpk pack straight to addons",
+      ],
+    },
+    modstudio: {
+      id: [
+        "Cover & HUD Maker (Workshop cover, portrait DXT5 VTF, & UI Showcase 1280×720)",
+        "Model Inspector (cek cap 65k vert / 127 bone / 32 mat + render 3 sudut Blender & PMX/XPS)",
+        "Texture & VMT Studio (Real-ESRGAN, full & cutout mipmaps, batch audit $nodecal & sv_consistency)",
+        "VPK & Workshop (pack VPK, bump versi, deteksi konflik, & Compiled MDL Quick Audit)",
+        "Audio / WAV Matcher untuk exact frame count sound.cache + preview audio langsung",
+      ],
+      en: [
+        "Cover & HUD Maker (Workshop covers, DXT5 VTF portraits, & 1280×720 UI Showcase)",
+        "Model Inspector (65k vert / 127 bone / 32 mat caps + Blender 3-angle renders & PMX/XPS)",
+        "Texture & VMT Studio (Real-ESRGAN, full & cutout mipmaps, $nodecal & sv_consistency audits)",
+        "VPK & Workshop (VPK pack, version bump, conflict scanner, & Compiled MDL Quick Audit)",
+        "Audio / WAV Matcher for exact sound.cache frame counts with built-in audio playback",
       ],
     },
   };
@@ -221,6 +242,60 @@
         },
       ],
     },
+    modstudio: {
+      id: [
+        {
+          t: "1. ATUR FOLDER WORKSPACE, L4D2 & BLENDER",
+          b: "Klik tombol <strong>Folder</strong> di pojok kanan atas untuk mengarahkan <strong>Workspace Modding</strong>, folder instalasi <strong>Left 4 Dead 2</strong> (berisi <code>bin\\vpk.exe</code> &amp; <code>addons\\</code>), dan <code>blender.exe</code>. Pengaturan disimpan otomatis di PC.",
+        },
+        {
+          t: "2. COVER, PORTRAIT VTF & UI SHOWCASE",
+          b: "Di tab <strong>Cover &amp; UI</strong>, muat gambar cutout (drag kiri untuk geser, scroll untuk zoom, klik kanan untuk Magic Wand hapus BG), lalu simpan sebagai <strong>Workshop Cover (&lt;980 KB)</strong> atau <strong>VTF Portrait (DXT5)</strong>. Pakai tombol <strong>UI Showcase</strong> untuk merakit <code>workshop_image05.jpg</code> (1280×720).",
+        },
+        {
+          t: "3. SCREENING MODEL 3D SEBELUM PORTING",
+          b: "Di tab <strong>Model Inspector</strong>, pilih arsip <code>.zip</code>/<code>.7z</code>/<code>.glb</code>/<code>.fbx</code>/<code>.blend</code>/<code>.pmx</code>/<code>.ascii</code> untuk mengecek semua batas keras engine L4D2 (<strong>65k verts</strong>, <strong>127 bones</strong>, <strong>32 materials</strong>, <strong>32.768 flexed indices</strong>) lengkap dengan render 3 sudut yang bisa di-zoom.",
+        },
+        {
+          t: "4. TEXTURE MIPMAPS & BATCH VMT AUDIT",
+          b: "Di tab <strong>Texture &amp; VMT</strong>, cek channel Alpha, upscale Real-ESRGAN, dan ekspor VTF dengan <strong>Full Mipmaps</strong> atau <strong>Cutout Alpha Mips</strong> untuk rambut/bulu. Jalankan <strong>Batch Audit</strong> untuk menambahkan <code>$nodecal 1</code> atau validasi <code>sv_consistency</code> Special Infected.",
+        },
+        {
+          t: "5. PACK VPK, MDL AUDIT & DETEKSI KONFLIK",
+          b: "Di tab <strong>VPK &amp; Workshop</strong>, bump <code>addonversion</code>, pack <code>.vpk</code>, jalankan <strong>Compiled MDL / VPK Quick Audit</strong>, lalu cek <strong>Deteksi Konflik Addon</strong> antara <code>addons\\</code> lokal dan <code>addons\\workshop\\</code> sebelum memasang atau membuka Workshop Manager.",
+        },
+        {
+          t: "6. AUDIO / WAV SOUND.CACHE MATCHER",
+          b: "Di tab <strong>Audio / WAV</strong>, cocokkan sample rate, channel, 16-bit PCM, dan <strong>exact frame count</strong> WAV pengganti terhadap WAV stock L4D2 (pad silence atau trim fade-out, satuan maupun batch folder) agar suara di game bebas kresek.",
+        },
+      ],
+      en: [
+        {
+          t: "1. CONFIGURE WORKSPACE, L4D2 & BLENDER FOLDERS",
+          b: "Click the <strong>Folders</strong> button in the top-right header to set your <strong>Modding Workspace</strong>, <strong>Left 4 Dead 2</strong> install directory (<code>bin\\vpk.exe</code> &amp; <code>addons\\</code>), and <code>blender.exe</code>. Paths are saved locally.",
+        },
+        {
+          t: "2. COVERS, VTF PORTRAITS & UI SHOWCASE",
+          b: "In <strong>Cover &amp; UI</strong>, load a cutout (left-drag to move, scroll to zoom, right-click Magic Wand to remove BG areas), then export as a <strong>Workshop Cover (&lt;980 KB)</strong> or <strong>DXT5 Portrait VTF</strong>. Use <strong>UI Showcase</strong> to build <code>workshop_image05.jpg</code> (1280×720).",
+        },
+        {
+          t: "3. SCREEN 3D MODELS BEFORE PORTING",
+          b: "In <strong>Model Inspector</strong>, inspect <code>.zip</code>/<code>.7z</code>/<code>.glb</code>/<code>.fbx</code>/<code>.blend</code>/<code>.pmx</code>/<code>.ascii</code> files against L4D2 hard caps (<strong>65k verts</strong>, <strong>127 bones</strong>, <strong>32 materials</strong>, <strong>32,768 flexed indices</strong>) with zoomable 3-angle Blender renders.",
+        },
+        {
+          t: "4. TEXTURE MIPMAPS & BATCH VMT AUDITS",
+          b: "In <strong>Texture &amp; VMT</strong>, inspect Alpha channels, upscale with Real-ESRGAN, and export VTFs with <strong>Full Mipmaps</strong> or <strong>Cutout Alpha Mips</strong> for hair/fur. Run <strong>Batch Audits</strong> to add <code>$nodecal 1</code> or check Special Infected <code>sv_consistency</code>.",
+        },
+        {
+          t: "5. PACK VPK, MDL AUDIT & CONFLICT SCANNER",
+          b: "In <strong>VPK &amp; Workshop</strong>, bump <code>addonversion</code>, pack <code>.vpk</code>, run <strong>Compiled MDL / VPK Quick Audit</strong>, and inspect <strong>Addon Conflict Scanner</strong> across local <code>addons\\</code> and <code>addons\\workshop\\</code> before installing or opening Workshop Manager.",
+        },
+        {
+          t: "6. AUDIO / WAV SOUND.CACHE MATCHER",
+          b: "In <strong>Audio / WAV</strong>, match sample rate, channels, 16-bit PCM, and <strong>exact frame count</strong> to stock L4D2 WAVs (silence padding or fade-out trim, single file or batch folder) to prevent in-game audio crackles.",
+        },
+      ],
+    },
   };
 
   function t(key) {
@@ -245,8 +320,9 @@
   }
 
   function hydrateTools() {
-    for (const key of ["spray", "crosshair"]) {
+    for (const key of ["spray", "crosshair", "modstudio"]) {
       const tool = cfg.tools[key];
+      if (!tool) continue;
       document.getElementById(`${key}-ver`).textContent = `v${tool.version}`;
       document.getElementById(`${key}-size`).textContent = tool.sizeMb;
       document.getElementById(`${key}-dl`).href = releaseUrl(tool);
@@ -257,10 +333,9 @@
   }
 
   function renderFeatures() {
-    const sList = document.getElementById("spray-feats");
-    const xList = document.getElementById("xhair-feats");
-    sList.innerHTML = FEATURES.spray[lang].map((item) => `<li>${item}</li>`).join("");
-    xList.innerHTML = FEATURES.crosshair[lang].map((item) => `<li>${item}</li>`).join("");
+    document.getElementById("spray-feats").innerHTML = FEATURES.spray[lang].map((item) => `<li>${item}</li>`).join("");
+    document.getElementById("xhair-feats").innerHTML = FEATURES.crosshair[lang].map((item) => `<li>${item}</li>`).join("");
+    document.getElementById("modstudio-feats").innerHTML = FEATURES.modstudio[lang].map((item) => `<li>${item}</li>`).join("");
   }
 
   function renderGuide() {

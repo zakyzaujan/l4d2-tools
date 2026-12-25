@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Coldweaver's L4D2 Tools — Spray &amp; Crosshair Maker</title>
-  <meta name="description" content="Aplikasi desktop offline & ringan untuk membuat Spray dan Custom HUD Crosshair Left 4 Dead 2." />
+  <title>Coldweaver's L4D2 Tools — Spray, Crosshair &amp; Mod Studio</title>
+  <meta name="description" content="Aplikasi desktop offline & ringan untuk membuat Spray, Custom HUD Crosshair, dan Mod Studio Left 4 Dead 2." />
   <link rel="icon" href="assets/favicon.ico" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <header class="site-header">
@@ -15,6 +15,7 @@
         <span class="brand-icons" aria-hidden="true">
           <img src="assets/spray-icon.png" alt="" />
           <img src="assets/crosshair-icon.png" alt="" />
+          <img src="assets/mod-studio-icon.png" alt="" />
         </span>
         <span class="brand-text">
           <span class="brand-title">COLDWEAVER'S L4D2 TOOLS</span>
@@ -42,7 +43,7 @@
         <div class="eyebrow" data-i18n="eyebrow">LEFT 4 DEAD 2 · STANDALONE WINDOWS .EXE</div>
         <h1 data-i18n-html="hero_title">UTILITAS DESKTOP <span>L4D2</span></h1>
         <p class="hero-lead" data-i18n="hero_lead">
-          Buat custom spray dan custom HUD crosshair untuk Left 4 Dead 2 langsung di PC, tanpa upload ke server.
+          Buat custom spray, custom HUD crosshair, hingga kelola port mod lengkap (cover, portrait VTF, VMT, VPK, &amp; WAV) untuk Left 4 Dead 2 langsung di PC.
         </p>
       </div>
     </section>
@@ -108,6 +109,33 @@
               <button class="mini-copy" type="button" data-copy-sha="crosshair" data-i18n="btn_copy">Salin</button>
             </div>
           </article>
+
+          <!-- MOD STUDIO -->
+          <article class="tool-card">
+            <div class="tool-top">
+              <img class="tool-icon" src="assets/mod-studio-icon.png" alt="L4D2 Mod Studio icon" />
+              <div class="tool-title-wrap">
+                <h3>L4D2 MOD STUDIO</h3>
+                <div class="tool-badges">
+                  <span class="badge accent" id="modstudio-ver">v2.0.0</span>
+                  <span class="badge" id="modstudio-size">27.4 MB</span>
+                  <span class="badge">Windows .exe</span>
+                </div>
+              </div>
+            </div>
+            <p class="tool-desc" data-i18n="modstudio_desc">
+              Studio modding L4D2 all-in-one: Cover &amp; HUD/UI Showcase, Model Inspector, Texture &amp; VMT, VPK &amp; MDL Audit, dan WAV Matcher.
+            </p>
+            <ul class="feat-list" id="modstudio-feats"></ul>
+            <div class="tool-actions">
+              <a class="btn btn-primary" id="modstudio-dl" href="#" target="_blank" rel="noopener" data-i18n="btn_download_modstudio">Download Mod Studio (.exe)</a>
+              <a class="btn btn-quiet" href="#guide" data-guide-jump="modstudio" data-i18n="btn_guide">Panduan</a>
+            </div>
+            <div class="sha-row">
+              <span class="sha-val" id="modstudio-sha">SHA256: ...</span>
+              <button class="mini-copy" type="button" data-copy-sha="modstudio" data-i18n="btn_copy">Salin</button>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -122,6 +150,7 @@
         <div class="guide-tabs" role="tablist">
           <button class="tab-btn active" type="button" data-guide-tab="crosshair">L4D2 Crosshair Maker</button>
           <button class="tab-btn" type="button" data-guide-tab="spray">L4D2 Spray Maker</button>
+          <button class="tab-btn" type="button" data-guide-tab="modstudio">L4D2 Mod Studio</button>
         </div>
 
         <div class="steps-stack" id="guide-steps"></div>
@@ -154,7 +183,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="site-config.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="site-config.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

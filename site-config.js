@@ -23,5 +23,14 @@ window.SITE_CONFIG = {
       sha256: "a2629076bd259a833da3b0c73a0e5ce453bf41e3f212816f43a4768e7d2de5a3",
       updated: "2026-12-19",
     },
+    modstudio: {
+      version: "2.0.0",
+      tag: "mod-studio-v2.0.0",
+      filename: "Coldweaver-L4D2-Mod-Studio.exe",
+      sizeMb: "27.4 MB",
+      bytes: 28758214,
+      sha256: "b610f26ba5027d0e344966c24ed416a23a1049ab891ee04d56e75cc2fb1b328a",
+      updated: "2026-12-25",
+    },
   },
 };
